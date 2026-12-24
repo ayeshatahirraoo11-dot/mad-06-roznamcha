@@ -30,4 +30,14 @@ void main() {
   // to open the weather service's address for your own city in a browser.
   // Copy the whole response into your test, and check that `fromJson` gives
   // the temperature and the unit that you can read in it.
+  test('my Lahore response becomes a Weather', () {
+    final json = jsonDecode(
+      r'''{"latitude":31.528997,"longitude":74.38995,"generationtime_ms":0.02849102020263672,"utc_offset_seconds":0,"timezone":"GMT","timezone_abbreviation":"GMT","elevation":219.0,"current_units":{"time":"iso8601","interval":"seconds","temperature_2m":"°C"},"current":{"time":"2026-12-24T16:15","interval":900,"temperature_2m":13.6}}''',
+    ) as Map<String, dynamic>;
+
+    final weather = Weather.fromJson(json);
+
+    expect(weather.temperature, 13.6);
+    expect(weather.unit, '°C');
+  });
 }

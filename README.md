@@ -55,8 +55,7 @@ Replace this picture with your own. Take a screenshot of the home screen on your
 
 ## AI log
 
-You keep a log of how you used AI in the file `AI_LOG.md`, next to this README (AI Level 2). This template has no `AI_LOG.md`, so that it can't replace yours. On the continue path, your log from week 5 stays. The handout gives the heading to add for week 6, and the text of the whole file if you start a new one.
-
+i used Ai where i find difficulty.
 ## Thanks
 
 The weather comes from Open-Meteo (https://open-meteo.com/), which is free for apps like this one and needs no key. The app names it next to the temperature, as its licence asks.
