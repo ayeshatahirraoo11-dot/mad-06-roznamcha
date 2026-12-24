@@ -53,7 +53,6 @@ Future<Weather> fetchCurrentWeather(Dio dio) async {
   } on DioException catch (error) {
     throw WeatherException(weatherErrorMessage(error));
   }
-  throw const WeatherException('The weather is not connected yet.');
 }
 
 /// Says what went wrong with a request, in words for the user.
